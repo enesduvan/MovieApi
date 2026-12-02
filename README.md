@@ -11,7 +11,7 @@ The solution file defines folders for:
 - Requirements
 
 ## Getting Started
-Open `MovieApi.slnx` with a compatible version of Visual Studio or the .NET SDK. Project files and implementation can be added or explored within the solution structure.
+Open `MovieApi.slnx` with a compatible version of Visual Studio or the .NET SDK. Explore the solution folders for implementation and project files.
 
 ## Status
-This repository currently contains the solution workspace. Refer to the source projects as they are added for concrete runtime and API instructions.
+This repository currently contains the solution workspace. Runtime requirements and API endpoints will be documented as implementation is added.
